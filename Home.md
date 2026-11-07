@@ -1,72 +1,106 @@
-# Python Dataset Generation
+# AquaInsights 360°
+## Drinking Water Marketplace & Product Intelligence Platform
 
-## Overview
+**A GYaaNa SAroVar (GYSV) Company Project**
 
-The dataset is generated using Python with NumPy and Pandas.
+Welcome to the official project documentation of AquaInsights 360°.
 
-The generator creates 10 million records in batches of 250,000 to avoid loading the entire dataset into memory at once.
+AquaInsights 360° is an end-to-end Business Intelligence and Data Analytics project developed under GYaaNa SAroVar (GYSV).
 
-## Technologies
+The project demonstrates how large-scale synthetic marketplace data can be generated, processed, modelled, analysed and transformed into interactive business intelligence dashboards using Python and Microsoft Power BI.
+
+---
+
+## Project Links
+
+| Resource | Link |
+|---|---|
+| Power BI Workspace | [Open Power BI Workspace](https://app.powerbi.com/groups/209fd166-dadf-41f1-9781-16728ae5c6a5/list?experience=power-bi) |
+| GitHub Repository | Add your repository URL |
+| GitHub Wiki | Add your Wiki URL |
+| Project Organization | GYaaNa SAroVar (GYSV) |
+
+**Power BI Access:** Workspace access may require an authorized Microsoft account.
+
+---
+
+## Project Specifications
+
+| Specification | Details |
+|---|---|
+| Project Name | AquaInsights 360° |
+| Organization | GYaaNa SAroVar (GYSV) |
+| Domain | Business Intelligence |
+| Dataset Records | 10,000,000 |
+| Dataset Columns | 55 |
+| Dataset Format | CSV |
+| Generation Method | Chunk-based generation |
+| Chunk Size | 250,000 |
+| CSV Part Files | 40 |
+| Date Range | 2023-01-01 to 2026-10-25 |
+| Random Seed | 42 |
+| Reporting Tool | Microsoft Power BI |
+| Programming Language | Python |
+
+---
+
+## Dashboard Modules
+
+### 01. AquaRevenue 360°
+Executive Sales & Revenue Intelligence
+
+### 02. AquaQuality 360°
+Product Portfolio & Water Quality Intelligence
+
+### 03. AquaBrand 360°
+Brand & Manufacturer Performance Intelligence
+
+### 04. AquaMarket 360°
+Marketplace & Seller Performance Intelligence
+
+### 05. AquaCommerce 360°
+Pricing, Inventory & Customer Insights
+
+---
+
+## Technology Stack
 
 - Python
 - NumPy
 - Pandas
-- pathlib
-- random
-- datetime
-- time
+- Microsoft Power BI
+- Power Query
+- DAX
+- CSV Data Processing
+- GitHub
 
-## Configuration
+---
 
-| Parameter | Value |
-|---|---|
-| TOTAL_ROWS | 10,000,000 |
-| CHUNK_SIZE | 250,000 |
-| RANDOM_SEED | 42 |
-| OUTPUT_DIR | Drinking_Water_Dataset |
-| SAVE_CSV | True |
-| SAVE_PARQUET | False |
+## Project Workflow
 
-## Generation Process
+1. Synthetic dataset generation.
+2. Data ingestion and preparation.
+3. Data quality validation.
+4. Power BI data modelling.
+5. DAX measure development.
+6. Interactive dashboard development.
+7. Business intelligence analysis.
+8. Project documentation and publication.
 
-1. Configure dataset size and output directory.
-2. Initialize random seeds.
-3. Define product and marketplace master data.
-4. Generate product identifiers.
-5. Generate packaging and water attributes.
-6. Generate prices and discounts.
-7. Generate seller and marketplace attributes.
-8. Generate geographic attributes.
-9. Generate date and sales attributes.
-10. Assemble exactly 55 columns.
-11. Validate the batch dimensions.
-12. Save each batch as a CSV file.
-13. Generate a dataset manifest.
+---
 
-## Run the Generator
+## Organization
 
-Install dependencies:
+**GYaaNa SAroVar (GYSV)**
 
-    pip install numpy pandas
+Project Category: Company Analytics Project
 
-Execute:
+---
 
-    python drinking_water_dataset_generator.py
+## Data Disclaimer
 
-## Expected Output
+This project uses synthetic data generated programmatically for demonstration and analytics development.
 
-Drinking_Water_Dataset/
+It does not represent verified commercial transactions, real marketplace sales, actual customer reviews, laboratory water-quality measurements or verified regulatory certifications.
 
-    drinking_water_part_0001.csv
-    drinking_water_part_0002.csv
-    ...
-    drinking_water_part_0040.csv
-    dataset_manifest.json
-
-## Reproducibility
-
-The random seed is set to 42 to support reproducible generation using the same code and software environment.
-
-## Notes
-
-Parquet output is optional and disabled by default. It requires pyarrow.
+All analytical results must be interpreted within the scope of the synthetic dataset.
